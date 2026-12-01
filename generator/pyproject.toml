@@ -5,8 +5,8 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "langgraph==1.2.18",
-    "langchain-google-genai>=4.4.2",
+    "langgraph==1.2.24",
+    "langchain-google-genai>=4.5.3",
     "google-genai>=2.34.0",
     "python-dotenv>=1.2.4",
 ]

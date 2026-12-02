@@ -2,7 +2,7 @@
 title = 'Diffusion vs Autoregressive Models in AI Image Generation'
 date = 2026-12-01T11:08:35.207104
 draft = false
-tags = ['diffusion-models', 'autoregressive-models', 'image-synthesis']
+tags = ['diffusion-models', 'autoregressive-models', 'image-synthesis', 'ai']
 description = 'Learn how diffusion and autoregressive models generate images and how modern AI architectures combine them.'
 +++
 

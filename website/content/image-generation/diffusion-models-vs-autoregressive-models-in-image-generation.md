@@ -2,7 +2,7 @@
 title = 'Diffusion Models vs Autoregressive Models in Image Generation'
 date = 2026-12-09T11:52:33.819791
 draft = false
-tags = ['image-generation-diffusion-models-autoregressive-models']
+tags = ['image-generation-diffusion-models-autoregressive-models', 'ai']
 description = 'Compare diffusion and autoregressive models for AI image generation speed and accuracy.'
 +++
 
